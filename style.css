@@ -1,0 +1,409 @@
+/* Reset / base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body {
+  line-height: 1.6;
+  color: #333;
+  background-color: #fff;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* HEADER / navegação */
+header {
+  background-color: #ff7b00;  /* laranja */
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+header .logo {
+  font-size: 1.8em;
+  font-weight: bold;
+}
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+header nav ul li a {
+  color: rgb(255, 255, 255);
+  font-weight: 500;
+  padding: 8px 12px;
+  transition: background-color 0.3s, color 0.3s;
+}
+header nav ul li a:hover,
+header nav ul li a.active {
+  background-color: rgb(255, 255, 255);
+  color: rgb(255, 123, 0);
+  border-radius: 4px;
+}
+
+/* Seção Hero (Home) */
+.hero {
+  background: url('images/hero-bg.jpg') center/cover no-repeat;
+  height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgb(255, 123, 0);
+  text-align: center;
+  padding: 0 20px;
+}
+.hero .hero-content {
+  max-width: 700px;
+}
+.hero h1 {
+  font-size: 2.8em;
+  margin-bottom: 15px;
+}
+.hero p {
+  font-size: 1.2em;
+  margin-bottom: 25px;
+}
+.hero .btn {
+  background-color: #ff7b00;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: background-color 0.3s, color 0.3s;
+}
+.hero .btn:hover {
+  background-color: white;
+  color: #ff7b00;
+}
+
+/* Seções padrão */
+section {
+  padding: 60px 15%;
+}
+section h2 {
+  color: #ff7b00;
+  margin-bottom: 20px;
+  font-size: 2em;
+}
+section p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Serviços (lista) */
+.servicos-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+.servicos-lista .servico {
+  background-color: #fff7f0;
+  padding: 20px;
+  border: 1px solid #ffd4b8;
+  border-radius: 8px;
+  text-align: center;
+}
+.servicos-lista .servico h3 {
+  margin-bottom: 10px;
+  color: #ff7b00;
+}
+
+/* Contato: formulário simples */
+.form-contato {
+  max-width: 500px;
+  margin: auto;
+}
+.form-contato label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+.form-contato input,
+.form-contato textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.form-contato button {
+  margin-top: 20px;
+  background-color: #ff7b00;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.form-contato button:hover {
+  background-color: white;
+  color: #ff7b00;
+  border: 1px solid #ff7b00;
+}
+
+/* RODAPÉ */
+footer {
+  background-color: #ff7b00;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-container img {
+  width: 50px; /* ajuste o tamanho se quiser */
+  height: auto;
+  position: relative;
+  top: -5px;
+}
+/* === Página de Contato === */
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.contato-container {
+  max-width: 1000px;
+  margin: 120px auto 60px;
+  padding: 20px;
+  text-align: center;
+}
+
+.contato-container h2 {
+  color: #ff6600;
+  margin-bottom: 10px;
+  font-size: 2em;
+}
+
+.subtitulo {
+  color: #555;
+  font-size: 1.1em;
+  margin-bottom: 40px;
+}
+
+.contato-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  justify-content: center;
+}
+
+.contato-card {
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  padding: 25px 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contato-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.contato-card i {
+  font-size: 35px;
+  color: #ff6600;
+  margin-bottom: 15px;
+}
+
+.contato-card h3 {
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.contato-card p, 
+.contato-card a {
+  color: #555;
+  font-size: 1em;
+  text-decoration: none;
+}
+
+.contato-card a:hover {
+  color: #ff6600;
+}
+
+footer {
+  background-color: #111;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  width: 100%;
+}
+
+/* === Tamanho da logo === */
+.logo img {
+  width: 50px;  /* ajuste o tamanho conforme quiser */
+  height: auto;
+}
+.logo {
+  display: flex;
+  align-items: center;   /* alinha verticalmente no centro */
+  gap: 10px;             /* espaço entre a logo e o nome */
+}
+
+.logo img {
+  width: 70px;           /* ajuste o tamanho da logo */
+  height: auto;
+}
+
+/* Mantém o rodapé fixo no fim */
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Estilo dos serviços */
+.servicos {
+  padding: 50px 10%;
+  text-align: center;
+}
+
+.servicos h2 {
+  color: #f07c00;
+  margin-bottom: 40px;
+}
+
+.servico-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 50px;
+  gap: 40px;
+}
+
+.servico-item img {
+  width: 45%;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.legenda {
+  text-align: left;
+  width: 45%;
+}
+
+.legenda h3 {
+  color: #000;
+  margin-bottom: 10px;
+}
+
+.legenda p {
+  color: #333;
+  font-size: 1.1em;
+}
+
+/* Rodapé */
+.footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+}
+
+/* Estrutura geral */
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Seção Sobre */
+.sobre {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 10%;
+  gap: 40px;
+}
+
+.texto-sobre {
+  width: 50%;
+}
+
+.texto-sobre h2 {
+  color: #f07c00;
+  margin-bottom: 20px;
+}
+
+.texto-sobre p {
+  font-size: 1.1em;
+  color: #333;
+  line-height: 1.6em;
+  margin-bottom: 15px;
+}
+
+.imagem-sobre {
+  width: 45%;
+}
+
+.imagem-sobre img {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+/* Responsivo para celular */
+@media (max-width: 768px) {
+  .sobre {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .texto-sobre, .imagem-sobre {
+    width: 100%;
+  }
+
+  .texto-sobre p {
+    text-align: justify;
+  }
+}
+
+/* Rodapé */
+.footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+}
+
+.funcionamento {
+  padding: 60px 10%;
+  text-align: left;
+}
+
+.funcionamento h2 {
+  color: #f07c00;
+  font-size: 2em;
+  margin-bottom: 15px;
+}
+
+.funcionamento p {
+  color: #333;
+  font-size: 1.1em;
+  line-height: 1.6em;
+  max-width: 800px;
+}
